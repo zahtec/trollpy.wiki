@@ -2,15 +2,8 @@ Welcome to the Trollpy wiki! Here you can find references to all the functions p
 
 ## Documentation
 
-- Functions
+- [Functions](https://github.com/zahtec/trollpy/wiki/Documentation)
 
-## Examples
+## Contributing
 
-**Enumerate:**
-
-```py
-from builtin import enumerate
-
-for i, item in enumerate(['Hello', 'World']):
-    print(i) # Random index each time going from 0 - (length of list-1)
-```
+- [Contribution Guide]()
