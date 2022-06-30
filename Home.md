@@ -6,4 +6,4 @@ Welcome to the Trollpy wiki! Here you can find references to all the functions p
 
 ## Contributing
 
-- [Contribution Guide]()
+- [Contribution Guide](https://github.com/zahtec/trollpy#-contribution-guide)
