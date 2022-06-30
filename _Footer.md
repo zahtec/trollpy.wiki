@@ -1,0 +1,1 @@
+⚠️ Please use Trollpy responsibly, thanks!
