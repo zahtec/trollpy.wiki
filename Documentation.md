@@ -31,4 +31,4 @@ for i, item in enumerate(['Hello', 'World', 'Troll']):
 ```
 *Note: The indexes in this provided example are random, they wont be exactly like this for you*
 
-Congrats, you've reached the end of the document! If you want to contribute to this repository, please read the [Contribution Guide]()
+Congrats, you've reached the end of the document! If you want to contribute to this repository, please read the [Contribution Guide](https://github.com/zahtec/trollpy#-contribution-guide)
